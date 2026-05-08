@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario Rossi — Full Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="site-header">
+        <h1>Mario Rossi</h1>
+        <p class="tagline">Full Stack Web Developer <i class="fas fa-code"></i> Specializzato in React &amp; Node.js</p>
+       
+        <nav>
+            <ul>
+                <li><a href="#chi-sono"><i class="fas fa-user-code"></i> Chi sono</a></li>
+                <li><a href="#competenze"><i class="fas fa-laptop-code"></i> Tech Stack</a></li>
+                <li><a href="#esperienze"><i class="fas fa-history"></i> Esperienze</a></li>
+                <li><a href="#progetti"><i class="fas fa-terminal"></i> Progetti</a></li>
+                <li><a href="#contatti"><i class="fas fa-paper-plane"></i> Contatti</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="chi-sono">
+            <h2>Chi sono</h2>
+            <img class="avatar" src="https://placehold.co/200x200" alt="Foto profilo di Mario Rossi">
+            <p>Trasformo idee complesse in applicazioni web scalabili e performanti. Mi chiamo Mario Rossi e sono un <strong>Full Stack Developer</strong> con una forte passione per l'architettura del software e l'esperienza utente.</p>
+            <p>Basato a Milano, aiuto aziende e startup a costruire prodotti digitali solidi. Dopo un percorso in <em>Informatica</em>, mi sono specializzato nello sviluppo di interfacce reattive e sistemi backend robusti, seguendo sempre le best practice del clean code.</p>
+        </section>
+
+        <section id="competenze">
+            <h2>Tech Stack</h2>
+            <p>Le tecnologie che utilizzo quotidianamente per dare vita ai miei progetti software.</p>
+           
+            <div class="skills-container">
+                <div class="skills-header">
+                    <span>Linguaggio / Framework</span>
+                    <span>Expertise</span>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <p><strong><i class="fab fa-react"></i> Frontend (React / Next.js)</strong></p>
+                        <small>Single Page Applications, State Management (Redux), Server-Side Rendering</small>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 90%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <p><strong><i class="fab fa-node-js"></i> Backend (Node.js / Express)</strong></p>
+                        <small>RESTful API, Autenticazione JWT, Integrazione Database NoSQL &amp; SQL</small>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 85%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <p><strong><i class="fas fa-tools"></i> DevOps &amp; Tools</strong></p>
+                        <small>Docker, Git Flow, CI/CD Pipelines, AWS Fundamentals</small>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 70%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="esperienze">
+            <h2>Esperienze Professionali</h2>
+            <p>Il mio percorso lavorativo nel mondo dello sviluppo software.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Periodo</th>
+                        <th scope="col">Ruolo</th>
+                        <th scope="col">Azienda / Freelance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025 - Oggi</td>
+                        <td>Senior Web Developer</td>
+                        <td>Tech Solutions Italia</td>
+                    </tr>
+                    <tr>
+                        <td>2023 - 2024</td>
+                        <td>Frontend Developer</td>
+                        <td>Digital Agency Milano</td>
+                    </tr>
+                    <tr>
+                        <td>2020 - 2023</td>
+                        <td>Junior Developer</td>
+                        <td>Startup Hub</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="progetti">
+            <h2>Progetti in Evidenza</h2>
+            <p>Una selezione di software e applicazioni web che ho progettato e sviluppato.</p>
+
+            <div class="projects-container">
+                <article class="project-card">
+                    <div class="project-content">
+                        <h3>E-commerce Dashboard <span class="badge">OPEN</span></h3>
+                        <p>Pannello di controllo per la gestione di ordini e inventario con grafici in tempo reale.</p>
+                        <a href="javascript:void(0)" class="github-link"><i class="fab fa-github"></i> Vedi Repo</a>
+                    </div>
+                </article>
+
+                <article class="project-card alt-border">
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>Applicazione per la produttività con sistema di drag-and-drop e notifiche push.</p>
+                        <a href="javascript:void(0)" class="github-link"><i class="fab fa-github"></i> Vedi Repo</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-content">
+                        <h3>API Gateway Service</h3>
+                        <p>Microservizio per la gestione centralizzata delle chiamate API e del caching dei dati.</p>
+                        <a href="javascript:void(0)" class="github-link"><i class="fab fa-github"></i> Vedi Repo</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="projects-footer">
+                <a href="progetti.html">Guarda tutti i progetti nel dettaglio <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <section id="contatti">
+            <h2>Iniziamo un Progetto</h2>
+            <p>Hai un'idea o una proposta lavorativa? Scrivimi e ti risponderò entro 24 ore.</p>
+
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="nome">Nome o Nome Azienda</label>
+                    <input type="text" id="nome" name="nome" placeholder="Inserisci il tuo nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Professionale</label>
+                    <input type="email" id="email" name="email" placeholder="nome@azienda.it" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="motivo">Oggetto del Messaggio</label>
+                    <select id="motivo" name="motivo">
+                        <option value="lavoro">Proposta di Lavoro</option>
+                        <option value="freelance">Progetto Freelance</option>
+                        <option value="tech">Informazioni Tecniche</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="messaggio">Dettagli del progetto o richiesta</label>
+                    <textarea id="messaggio" name="messaggio" rows="5" placeholder="Scrivi qui i dettagli..." required></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="consenso" name="consenso" required>
+                    <label for="consenso">Accetto il trattamento dei dati personali</label>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <i class="fas fa-paper-plane"></i> Invia Proposta
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="site-footer">
+        <div class="social-icons">
+            <a href="javascript:void(0)"><i class="fab fa-github"></i></a>
+            <a href="javascript:void(0)"><i class="fab fa-linkedin"></i></a>
+            <a href="javascript:void(0)"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>© 2026 Mario Rossi — Full Stack Developer — Made with <i class="fas fa-heart"></i> and Code</p>
+    </footer>
+
+</body>
+</html>

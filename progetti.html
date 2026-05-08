@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progetti Dettagliati — Mario Rossi Portfolio</title>
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="progetti-page">
+
+    <header id="site-header">
+        <h1>Showcase Progetti</h1>
+        <p class="tagline">Analisi tecnica e architettura delle soluzioni sviluppate</p>
+       
+        <a href="index.html" class="back-home-tab">
+            <i class="fas fa-arrow-left"></i> Torna alla home
+        </a>
+    </header>
+
+    <main>
+        <article class="project-detailedCard">
+            <header>
+                <h3><span class="marker">♦</span> E-commerce Dashboard</h3>
+                <p class="project-tech"><strong>Stack:</strong> React, Chart.js, Firebase, Tailwind CSS.</p>
+            </header>
+            <div class="project-description">
+                <p><strong>Un pannello amministrativo completo per la gestione delle vendite. Permette di monitorare i ricavi in tempo reale tramite grafici dinamici e gestire l'inventario prodotti con un'interfaccia intuitiva.</strong></p>
+               
+                <p>Cosa ho imparato: gestire lo stato globale dell'app con <strong>Context API</strong>. Ottimizzare le performance dei componenti React per il rendering di grandi dataset. Implementazione di filtri avanzati e ordinamento dati lato client.</p>
+            </div>
+            <footer>
+                <a href="javascript:void(0)" class="github-link"><i class="fab fa-github"></i> Vedi Repository</a>
+            </footer>
+        </article>
+
+        <article class="project-detailedCard">
+            <header>
+                <h3><span class="marker">♦</span> Task Management App</h3>
+                <p class="project-tech"><strong>Stack:</strong> Next.js, TypeScript, PostgreSQL, Prisma.</p>
+            </header>
+            <div class="project-description">
+                <p><strong>Applicazione per l'organizzazione del lavoro in team. Include board stile Kanban, scadenze intelligenti e un sistema di autenticazione sicuro per diversi livelli di accesso.</strong></p>
+               
+                <p>Cosa ho imparato: tipizzazione rigorosa con <strong>TypeScript</strong> per ridurre i bug a runtime. Modellazione del database relazionale con <strong>Prisma ORM</strong>. Gestione delle Server Actions in Next.js per operazioni CRUD sicure e veloci.</p>
+            </div>
+            <footer>
+                <a href="javascript:void(0)" class="github-link"><i class="fab fa-github"></i> Vedi Repository</a>
+            </footer>
+        </article>
+
+        <article class="project-detailedCard">
+            <header>
+                <h3><span class="marker">♦</span> API Gateway Service</h3>
+                <p class="project-tech"><strong>Stack:</strong> Node.js, Express, Redis, Docker.</p>
+            </header>
+            <div class="project-description">
+                <p><strong>Un microservizio progettato per smistare il traffico tra diversi backend, gestendo il caching delle risposte e il rate limiting per proteggere i server da sovraccarichi.</strong></p>
+               
+                <p>Cosa ho imparato: architettura a microservizi e comunicazione tra container con <strong>Docker Compose</strong>. Implementazione di strategie di caching efficienti tramite <strong>Redis</strong>. Test di carico e debugging di processi asincroni complessi.</p>
+            </div>
+            <footer>
+                <a href="javascript:void(0)" class="github-link"><i class="fab fa-github"></i> Vedi Repository</a>
+            </footer>
+        </article>
+
+        <section class="project-detailedCard" id="contatti">
+            <h2><span class="marker">♦</span> Richiedi una Consulenza Tech</h2>
+            <p>Hai bisogno di supporto per lo sviluppo di un'applicazione o vuoi discutere di una collaborazione tecnica?</p>
+
+            <form action="#">
+                <div class="form-group">
+                    <label for="nome">Nome / Azienda</label>
+                    <input type="text" id="nome" name="nome" placeholder="Il tuo nome o quello della tua società">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Aziendale</label>
+                    <input type="email" id="email" name="email" placeholder="email@azienda.it">
+                </div>
+
+                <div class="form-group">
+                    <label for="motivo">Tipo di richiesta</label>
+                    <select id="motivo" name="motivo">
+                        <option value="sviluppo">Sviluppo Web Full Stack</option>
+                        <option value="consulenza">Consulenza Architetturale</option>
+                        <option value="bug">Fix & Manutenzione</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="messaggio">Descrizione del progetto</label>
+                    <textarea id="messaggio" name="messaggio" rows="5" placeholder="Parlami della tua idea o del problema tecnico da risolvere..."></textarea>
+                </div>
+
+                <div class="form-group-checkbox">
+                    <input type="checkbox" id="privacy" name="privacy">
+                    <label for="privacy">Accetto il trattamento dei dati personali per fini professionali</label>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <i class="fas fa-paper-plane"></i> Invia Messaggio
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="site-footer">
+        <div class="social-icons">
+            <a href="javascript:void(0)"><i class="fab fa-github"></i></a>
+            <a href="javascript:void(0)"><i class="fab fa-linkedin"></i></a>
+            <a href="javascript:void(0)"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>© 2026 Mario Rossi — Full Stack Engineering — Professional Portfolio</p>
+    </footer>
+
+</body>
+</html>
